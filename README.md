@@ -1,2 +1,1 @@
-# PhiloLab
-Site statique sans dépendances. Ouvrir index.html pour tester localement. Pour Vercel : créer un dépôt GitHub contenant index.html, data.js et vercel.json à la racine, puis importer ce dépôt dans Vercel (Framework Preset : Other, pas de commande de build). Déployer. La progression et les brouillons sont locaux au navigateur. Aucun compte ni mot de passe intégré. Les plans hors nature sont des propositions pédagogiques ; les textes du cours sont reformulés.
+
