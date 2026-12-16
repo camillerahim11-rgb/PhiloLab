@@ -1,3 +1,3 @@
-# MUSE
+# MUSE — accès public
 
-Dans Vercel, configurer AI_GATEWAY_API_KEY (clé AI Gateway), MUSE_MODEL (identifiant provider/model disponible dans AI Gateway), MUSE_ACCESS_CODE (code privé fort). Redéployer. Ouvrir /muse. Ne jamais publier les clés dans GitHub. Les appels peuvent coûter de l’argent : configurer un plafond de dépenses et une limitation de débit avant ouverture publique. Le code est partagé, pas un système de comptes. Les messages sont envoyés au fournisseur IA; aucun historique persistant n’est ajouté par MUSE.
+Configurer AI_GATEWAY_API_KEY et MUSE_MODEL dans Vercel puis redéployer. Aucun code d’accès nécessaire. Limite indicative : 5 requêtes par 10 minutes par adresse IP et instance serveur, non globale et réinitialisable. Avant ouverture publique, configurer un plafond de dépenses côté fournisseur et une limitation distribuée ou Vercel Firewall. Les messages sont envoyés au fournisseur IA. Ne jamais publier les clés.
